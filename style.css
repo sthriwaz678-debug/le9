@@ -1,0 +1,34 @@
+*{
+   background-color: aquamarine;
+}
+h5{
+    background-color: chartreuse;
+    text-decoration-color: black;
+}
+#id1{
+    background-color: color(from color srgb r g b);
+    color: bisque;
+}
+.R{
+    background-color: burlywood;
+    color: rgb(0, 0, 0);
+    stroke-width: 10%;
+}
+.a{
+    border: 2px solid black
+}
+.R{
+    border:1px solid green
+}
+h4{
+    background-color: chocolate;
+    color: azure;
+}
+img{
+    width: 500px;
+    height: 300px;
+    border: 5px solid black;
+}
+*{
+font-size: 20px;
+}
